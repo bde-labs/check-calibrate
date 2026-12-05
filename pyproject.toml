@@ -1,0 +1,37 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "check-calibrate"
+version = "0.1.0"
+description = "Calibrate a project's check script against known good and bad control variants offline."
+readme = "README.md"
+requires-python = ">=3.9"
+license = {text = "MIT"}
+keywords = ["testing", "mutation-testing", "calibration", "quality-assurance", "ci", "cli", "offline"]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Environment :: Console",
+  "Intended Audience :: Developers",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.9",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+  "Topic :: Software Development :: Quality Assurance",
+  "Topic :: Software Development :: Testing",
+]
+dependencies = []
+
+[project.scripts]
+check-calibrate = "check_calibrate.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/bde-labs/check-calibrate"
+Repository = "https://github.com/bde-labs/check-calibrate"
+Issues = "https://github.com/bde-labs/check-calibrate/issues"
+
+[tool.setuptools.packages.find]
+include = ["check_calibrate*"]
